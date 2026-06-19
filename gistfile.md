@@ -24,6 +24,22 @@ When you add files to your mod, to pack them, you need to put them in the files 
 
 Edit line 12, the line that says `packer.pck_start("pack.pck")`, replacing `pack.pck` with `res://mod_packs/mod_id/mod_id.pck`
 
+## mod.json
+
+Your mod's mod.json file is stored in your mod's mod pack folder at `res://mod_packs/mod_id/mod.json`. This file tells the mod loader what your mod id is and what .pck files to load. Assuming you are only loading one pck file with the same name as your mod, this is what it should look like:
+
+```
+{
+    "id": "mod_id",
+    "packs":[
+        {
+            "path":"mod_id.pck",
+            "override":true
+        }
+    ]
+}
+```
+
 ## Mod Scene & Mod Script
 > [!NOTE]
 > For mods which just replace scripts or assets, having a mod script is not necessary. Howerver, overwriting scripts doesn't work for all scripts outside of the editor and posting large amounts of the the game's code is not a nice thing to do to the developers.
