@@ -87,3 +87,24 @@ A spell's script is stored in `res://source/spells/spell_id.gd`, sprite in `res:
 The spell's script determines the effects when it is used  
 The spell's sprite determines what it looks like
 The spell's strings determine how many charges it has, what characters are used to charge it, discription, tooltip, and a few other things
+
+# Testing mods
+
+## Testing in the release version of the game
+
+Copy folders for the mods you want to test from the `res://mod_packs` folder to a mods folder next to the steam version's executible  
+```
+.../steamapps/commom/Pronoun Palace
+| Pronoun Palace.exe / x86_64
+| mods
+| | mod_id
+| | | mod.json
+| | | mod_id.pck
+```
+
+The steam version of the game does not output to console but you can find the logs at:  
+Windoes: %APPDATA%/Pronoun Palace/logs/godot.log
+MacOS: ~/Library/Application Support/Pronoun Palace/logs/godot.log
+Linux: ~/.local/share/Pronoun Palace/logs/godot.log
+
+Some messages might not be saved to the log until you close the game
