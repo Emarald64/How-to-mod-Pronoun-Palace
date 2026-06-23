@@ -73,22 +73,15 @@ You can add new entries, but not replace them, by creating files in folders with
 
 To replace any string entries that already exist, you have to override the whole file
 
-## Overriding Scipts and Scenes loaded by name
-
-Things that are loaded by name: enemies, charactors, and spells (and i guess tile statuses) can be replaced by replacing their script or scene file.
-
-> [!IMPORTANT]
-> Overriding assets loaded by name allows you to change how they behave but does not allow you to add more or change how or when they are used 
-
-### Spells
-
-A spell's script is stored in `res://source/spells/spell_id.gd`, sprite in `res://arte/spells/spell_id.png` and strings in `res://strings/spells.txt`
-
-The spell's script determines the effects when it is used  
-The spell's sprite determines what it looks like
-The spell's strings determine how many charges it has, what characters are used to charge it, discription, tooltip, and a few other things
-
 # Testing mods
+
+## Testing you mods run in editor
+
+I usually comment out line #17 (`load_mod_packs()`) or edit my mod.json while testing in the editor, replacing "packs" with "\_packs", so the game uses the scripts and resources I just wrote instead on the ones I last packed.
+
+If you comment out `load_mod_packs()`, the game still required the .pck to be there, even though it won't load it. ALso, if you are using other mod's .pck files steam of their source, they won't be loaded
+
+If you edit your mod's mod.json, you will have to make sure to fix it before testing in the steam version of the game, or releaseing your mod
 
 ## Testing in the release version of the game
 
