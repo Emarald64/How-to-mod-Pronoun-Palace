@@ -77,7 +77,7 @@ To replace any string entries that already exist, you have to override the whole
 
 ## Testing you mods run in editor
 
-I usually comment out line #17 (`load_mod_packs()`) or edit my mod.json while testing in the editor, replacing "packs" with "\_packs", so the game uses the scripts and resources I just wrote instead on the ones I last packed.
+I usually comment out line #17 of `res://source/autoload/mod_loader.gd` (`load_mod_packs()`) or edit my mod.json while testing in the editor, replacing "packs" with "\_packs", so the game uses the scripts and resources I just wrote instead on the ones I last packed.
 
 If you comment out `load_mod_packs()`, the game still required the .pck to be there, even though it won't load it. ALso, if you are using other mod's .pck files steam of their source, they won't be loaded
 
