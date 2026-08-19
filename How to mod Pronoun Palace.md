@@ -24,7 +24,7 @@ To run it, press ctrl+shift+x or press File->Run
 
 ## mod.json
 
-Your mod's mod.json file is stored in your mod's mod pack folder at `res://mod_packs/mod_id/mod.json`. This file tells the mod loader what your mod id is and what .pck files to load. Assuming you are only loading one pck file with the same name as your mod, this is what it should look like:
+Your mod's mod.json file is stored in your mod's mod pack folder at `res://mods/mod_id/mod.json`. This file tells the mod loader what your mod id is and what .pck files to load. Assuming you are only loading one pck file with the same name as your mod, this is what it should look like:
 
 ```
 {
@@ -130,13 +130,13 @@ To test your spell in game, you can give it to yourself by opening the dev conso
 
 # Testing mods
 
-## Testing you mods run in editor
+## Testing your mods in the editor
 
-You can add a .authoring file to your mod's folder to prevent the .pck for your mod from being loaded
+You can add a `mod.authoring` file to your mod's folder to prevent the .pck for your mod from being loaded
 
 ## Testing in the release version of the game
 
-Copy folders for the mods you want to test from the `res://mod_packs` folder to a mods folder next to the steam version's executible  
+Copy the mod.json and mod.pck for the mods you want to test to a mods folder next to the steam version's executible  
 ```
 .../steamapps/commom/Pronoun Palace
 | Pronoun Palace.exe / x86_64
